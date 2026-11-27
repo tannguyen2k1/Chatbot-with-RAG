@@ -276,8 +276,10 @@ export const AuthProvider = ({ children }) => {
     setGlobalAccessToken(() => accessToken);
   }, [accessToken]);
 
-  // Gate rendering until auth check completes (except on auth pages)
-  if (isLoading && !isAuthPath(pathname)) {
+  // Gate protected routes until a user is confirmed. Checking only isLoading
+  // let the page flash while router.replace("/auth/login") was still pending
+  // after a failed refresh (or right after logout).
+  if (!isAuthPath(pathname) && (isLoading || !user)) {
     return null;
   }
 
