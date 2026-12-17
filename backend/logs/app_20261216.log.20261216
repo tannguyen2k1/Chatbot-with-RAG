@@ -1,0 +1,116 @@
+2026-12-16 20:32:00,482 [INFO] app: GET / 200 0.62ms UA=curl/8.23.0 IP=127.0.0.1 user_id=-
+2026-12-16 20:32:06,703 [INFO] app: GET /docs 200 0.39ms UA=curl/8.23.0 IP=127.0.0.1 user_id=-
+2026-12-16 20:33:11,102 [INFO] app: POST /api/auth/refresh 401 2.54ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.150.0 Chrome/150.0.7871.250 Electron/43.8.13 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:33:39,763 [INFO] app: GET / 200 0.46ms UA=curl/8.23.0 IP=127.0.0.1 user_id=-
+2026-12-16 20:33:41,362 [INFO] app: POST /api/auth/refresh 200 83.04ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:33:41,681 [INFO] app: GET /api/utc/sample-questions 200 223.71ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:33:41,710 [INFO] app: GET /api/configs/general 200 263.55ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:33:41,728 [INFO] app: GET /api/configs/chat 200 266.65ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:33:42,708 [INFO] app: GET /api/conversations 200 35.20ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:33:42,774 [INFO] app: GET /api/conversations 200 22.91ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:33:53,528 [INFO] app: GET /api/configs/general 200 25.82ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:33:54,975 [INFO] app: GET /api/conversations 200 11.46ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:34:04,047 [INFO] app: GET /api/configs/chat 200 14.52ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:34:51,592 [INFO] app: GET /api/utc/domains 200 6.78ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:34:51,611 [INFO] app: GET /api/utc/documents 200 23.35ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:35:18,908 [INFO] app: POST /api/auth/login 200 223.69ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:35:18,972 [INFO] app: GET /api/configs/general 200 18.52ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:35:19,585 [INFO] app: GET /api/utc/sample-questions 200 5.08ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:35:19,597 [INFO] app: GET /api/configs/chat 200 19.58ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:35:20,219 [INFO] app: GET /api/conversations 200 25.86ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:35:20,347 [INFO] app: GET /api/conversations 200 20.02ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:35:21,980 [INFO] app: GET /api/conversations 200 8.49ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:35:22,010 [INFO] app: GET /api/conversations 200 10.50ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:35:24,355 [INFO] app: POST /api/auth/refresh 200 30.87ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:35:24,398 [INFO] app: GET /api/configs/general 200 19.99ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:35:25,096 [INFO] app: GET /api/utc/sample-questions 200 12.31ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:35:25,119 [INFO] app: GET /api/configs/chat 200 39.94ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:35:25,128 [INFO] app: GET /api/conversations 200 20.97ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:35:25,180 [INFO] app: GET /api/conversations 200 13.06ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:05,997 [INFO] app: POST /api/auth/login 200 306.58ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:37:06,047 [INFO] app: GET /api/configs/general 200 17.92ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:06,668 [INFO] app: GET /api/utc/sample-questions 200 5.17ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:06,685 [INFO] app: GET /api/configs/chat 200 24.91ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:06,687 [INFO] app: GET /api/conversations 200 12.13ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:06,721 [INFO] app: GET /api/conversations 200 10.78ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:09,072 [INFO] app: GET /api/conversations 200 8.87ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:09,108 [INFO] app: GET /api/conversations 200 13.73ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:13,097 [INFO] app: POST /api/conversations/new-with-message 200 3768.47ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:14,725 [INFO] app: GET /api/conversations 200 13.55ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:16,950 [INFO] app: POST /api/ingestion/file 200 17.52ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:18,495 [INFO] app: GET /api/ingestion/jobs/2e4a00ea-f531-473f-a076-f44aa5cc9b0e 200 22.45ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:30,114 [INFO] app: POST /api/auth/login 200 216.14ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:37:30,165 [INFO] app: GET /api/configs/general 200 19.99ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:30,765 [INFO] app: GET /api/utc/sample-questions 200 6.96ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:30,785 [INFO] app: GET /api/configs/chat 200 30.16ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:30,787 [INFO] app: GET /api/conversations 200 13.90ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:30,822 [INFO] app: GET /api/conversations 200 15.00ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:33,206 [INFO] app: GET /api/conversations 200 10.81ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:33,253 [INFO] app: GET /api/conversations 200 9.77ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:35,774 [INFO] app: POST /api/conversations/new-with-message 200 2263.96ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:36,861 [INFO] app: GET /api/conversations 200 11.34ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:40,370 [INFO] app: POST /api/auth/refresh 200 37.13ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:37:40,519 [INFO] app: GET /api/utc/sample-questions 200 15.68ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:40,588 [INFO] app: GET /api/configs/general 200 87.01ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:40,592 [INFO] app: GET /api/configs/chat 200 89.79ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:37:40,642 [INFO] app: GET /api/conversations 200 118.90ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:37:40,647 [INFO] app: GET /api/conversations 200 109.92ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:38:16,213 [INFO] app: POST /api/auth/login 200 377.32ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:38:16,283 [INFO] app: GET /api/configs/general 200 20.88ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:38:17,366 [INFO] app: GET /api/utc/sample-questions 200 9.70ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:38:17,389 [INFO] app: GET /api/conversations 200 12.38ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:38:17,394 [INFO] app: GET /api/configs/chat 200 42.58ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:38:17,436 [INFO] app: GET /api/conversations 200 13.57ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:38:19,310 [INFO] app: GET /api/conversations 200 13.03ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:38:19,349 [INFO] app: GET /api/conversations 200 11.64ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:38:20,819 [INFO] app: GET /api/conversations/1 200 13.86ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:38:22,804 [INFO] app: GET /api/conversations/2 200 11.11ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:39:33,875 [INFO] app: POST /api/auth/login 200 206.76ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:39:33,958 [INFO] app: GET /api/configs/general 200 56.76ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:39:34,534 [INFO] app: GET /api/conversations 200 55.71ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:39:34,551 [INFO] app: GET /api/utc/sample-questions 200 81.65ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:39:34,564 [INFO] app: GET /api/configs/chat 200 99.39ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:39:34,579 [INFO] app: GET /api/conversations 200 12.04ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:39:36,950 [INFO] app: GET /api/conversations 200 11.86ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:39:36,980 [INFO] app: GET /api/conversations 200 10.00ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:39:39,472 [INFO] app: POST /api/auth/refresh 200 37.73ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:39:39,505 [INFO] app: GET /api/configs/general 200 14.87ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:39:39,831 [INFO] app: GET /api/configs/chat 200 20.52ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:39:39,886 [INFO] app: GET /api/utc/stats 200 77.25ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:43:14,579 [INFO] app: GET / 200 0.32ms UA=curl/8.23.0 IP=127.0.0.1 user_id=-
+2026-12-16 20:43:48,395 [INFO] app: POST /api/auth/login 200 255.19ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:43:48,516 [INFO] app: GET /api/configs/general 200 91.77ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:43:49,006 [INFO] app: GET /api/utc/sample-questions 200 5.71ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:43:49,031 [INFO] app: GET /api/conversations 200 17.26ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:43:49,032 [INFO] app: GET /api/configs/chat 200 33.94ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:43:49,072 [INFO] app: GET /api/conversations 200 18.30ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:43:51,482 [INFO] app: GET /api/conversations 200 13.96ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:43:51,510 [INFO] app: GET /api/conversations 200 9.97ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:43:52,180 [INFO] app: POST /api/auth/refresh 200 29.82ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:43:52,211 [INFO] app: GET /api/configs/general 200 16.45ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:43:52,520 [INFO] app: GET /api/utc/domains 200 8.70ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:43:52,541 [INFO] app: GET /api/utc/documents 200 26.74ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:43:52,542 [INFO] app: GET /api/configs/chat 200 26.43ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:03,917 [INFO] app: POST /api/auth/refresh 200 37.23ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:44:03,947 [INFO] app: GET /api/configs/general 200 14.50ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:04,259 [INFO] app: GET /api/utc/domains 200 12.07ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:04,278 [INFO] app: GET /api/configs/chat 200 27.81ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:04,280 [INFO] app: GET /api/utc/faqs 200 32.07ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:09,667 [INFO] app: POST /api/auth/refresh 200 49.71ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:44:09,698 [INFO] app: GET /api/configs/general 200 15.81ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:10,008 [INFO] app: GET /api/configs/chat 200 16.40ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:10,015 [INFO] app: GET /api/vectors/collections 200 23.70ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:10,032 [INFO] app: GET /api/configs/chat 200 13.74ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:31,801 [INFO] app: POST /api/auth/login 200 200.06ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:44:31,854 [INFO] app: GET /api/configs/general 200 14.82ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:32,392 [INFO] app: GET /api/utc/sample-questions 200 4.92ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:32,410 [INFO] app: GET /api/conversations 200 10.03ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:44:32,412 [INFO] app: GET /api/configs/chat 200 25.56ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:32,446 [INFO] app: GET /api/conversations 200 17.51ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:44:34,881 [INFO] app: GET /api/conversations 200 15.84ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:44:34,908 [INFO] app: GET /api/conversations 200 10.80ms UA=node IP=127.0.0.1 user_id=1
+2026-12-16 20:44:35,716 [INFO] app: POST /api/auth/refresh 200 124.13ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-16 20:44:35,796 [INFO] app: GET /api/configs/general 200 63.90ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:36,077 [INFO] app: GET /api/vectors/collections 200 26.37ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:36,087 [INFO] app: GET /api/configs/chat 200 34.66ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-16 20:44:36,117 [INFO] app: GET /api/configs/chat 200 23.54ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1

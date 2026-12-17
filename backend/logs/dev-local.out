@@ -1,0 +1,235 @@
+Starting seeding process...
+[SEED] Seeding global roles...
+[INFO] Global role root already exists
+[INFO] Global role admin already exists
+[INFO] Global role staff already exists
+[INFO] Global role student already exists
+[INFO] Global role user already exists
+[SEED] Seeding global modules and permissions...
+[INFO] Global module user already exists
+[INFO] Global module role already exists
+[INFO] Global module permission already exists
+[INFO] Global module module already exists
+[INFO] Global module audit_log already exists
+[INFO] Global module demo already exists
+[INFO] Global module vector already exists
+[INFO] Global module ingestion already exists
+[INFO] Global module config already exists
+[INFO] Global module document already exists
+[INFO] Global module faq already exists
+[INFO] Global module ticket already exists
+[INFO] Global module stats already exists
+[INFO] Global permission user.view already exists
+[INFO] Global permission user.create already exists
+[INFO] Global permission user.update already exists
+[INFO] Global permission user.delete already exists
+[INFO] Global permission user.reset-password already exists
+[INFO] Global permission role.view already exists
+[INFO] Global permission role.create already exists
+[INFO] Global permission role.update already exists
+[INFO] Global permission role.delete already exists
+[INFO] Global permission role.assign-role already exists
+[INFO] Global permission permission.view already exists
+[INFO] Global permission permission.create already exists
+[INFO] Global permission permission.assign already exists
+[INFO] Global permission permission.remove already exists
+[INFO] Global permission permission.check already exists
+[INFO] Global permission module.view already exists
+[INFO] Global permission module.create already exists
+[INFO] Global permission audit_log.view already exists
+[INFO] Global permission audit_log.create already exists
+[INFO] Global permission audit_log.update already exists
+[INFO] Global permission audit_log.delete already exists
+[INFO] Global permission demo.view already exists
+[INFO] Global permission demo.create already exists
+[INFO] Global permission demo.update already exists
+[INFO] Global permission demo.delete already exists
+[INFO] Global permission vector.view already exists
+[INFO] Global permission vector.create already exists
+[INFO] Global permission vector.update already exists
+[INFO] Global permission vector.delete already exists
+[INFO] Global permission ingestion.view already exists
+[INFO] Global permission ingestion.create already exists
+[INFO] Global permission ingestion.update already exists
+[INFO] Global permission ingestion.delete already exists
+[INFO] Global permission config.view already exists
+[INFO] Global permission config.create already exists
+[INFO] Global permission config.update already exists
+[INFO] Global permission config.delete already exists
+[INFO] Global permission document.view already exists
+[INFO] Global permission document.create already exists
+[INFO] Global permission document.update already exists
+[INFO] Global permission document.delete already exists
+[INFO] Global permission faq.view already exists
+[INFO] Global permission faq.create already exists
+[INFO] Global permission faq.update already exists
+[INFO] Global permission faq.delete already exists
+[INFO] Global permission ticket.view already exists
+[INFO] Global permission ticket.create already exists
+[INFO] Global permission ticket.update already exists
+[INFO] Global permission ticket.delete already exists
+[INFO] Global permission stats.view already exists
+[SEED] Seeding global role permissions...
+[INFO] Root role already has all permissions
+[INFO] Admin role already has all permissions
+[INFO] staff role permissions already up to date
+[SEED] Seeding root user...
+[INFO] Root user already exists
+[INFO] Root user already has root role
+[SEED] Seeding default data...
+[INFO] Role root already exists
+[INFO] Role admin already exists
+[INFO] Role staff already exists
+[INFO] Role student already exists
+[INFO] Role user already exists
+[OK] Seeding completed successfully!
+[Qdrant] Connected! Collections: ['default']
+[AI Models] Loading language models (Embedding, Reranker, NER)...
+[AI Models] Models loaded successfully!
+[Qdrant] Collection 'default' already exists.
+[Query Classifier] Training classifier...
+[Query Classifier] Rebuild with Feature Engineering + Threshold Tuning
+
+--- Threshold Tuning (target: recall-1 >= 0.97, then max F1-1 / recall-0) ---
+ Threshold      Acc  Precision0   Recall0  Precision1   Recall1    F1-1    FN    FP
+----------------------------------------------------------------------------------------
+      -0.3   0.9252      0.9818    0.8405      0.8927    0.9884  0.9381     4    41
+      -0.2   0.9352      0.9781    0.8677      0.9091    0.9855  0.9458     5    34
+      -0.1   0.9369      0.9620    0.8872      0.9205    0.9739  0.9465     9    29
+      +0.0   0.9419      0.9549    0.9066      0.9330    0.9681  0.9502    11    24
+      +0.1   0.9452      0.9553    0.9144      0.9382    0.9681  0.9529    11    22
+      +0.2   0.9502      0.9558    0.9261      0.9462    0.9681  0.9570    11    19
+----------------------------------------------------------------------------------------
+>>> Best threshold: -0.1
+
+Accuracy: 0.9369
+                 Predicted
+                 0      1
+Actual 0     228     29
+       1       9    336
+
+              precision    recall  f1-score   support
+
+           0     0.9620    0.8872    0.9231       257
+           1     0.9205    0.9739    0.9465       345
+
+    accuracy                         0.9369       602
+   macro avg     0.9413    0.9305    0.9348       602
+weighted avg     0.9383    0.9369    0.9365       602
+
+INFO:     127.0.0.1:12172 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47644 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35549 - "POST /api/auth/refresh HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62867 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51535 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51538 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51536 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51539 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22441 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58987 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50409 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35675 - "GET /api/utc/domains HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35676 - "GET /api/utc/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60442 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60443 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60445 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60444 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60446 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60446 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60446 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60446 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26184 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26185 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26188 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26187 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60446 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60446 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5854 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5856 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5858 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5857 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5859 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5859 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5859 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5859 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5859 - "POST /api/conversations/new-with-message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5859 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61556 - "POST /api/ingestion/file?collection_name=datn_hocbong_191200907 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61561 - "GET /api/ingestion/jobs/2e4a00ea-f531-473f-a076-f44aa5cc9b0e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43252 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43253 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43255 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43254 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "POST /api/conversations/new-with-message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39066 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39070 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39068 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39069 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39071 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44763 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44764 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18664 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18665 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18663 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18665 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18665 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18665 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20429 - "GET /api/conversations/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20430 - "GET /api/conversations/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37826 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37827 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38131 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38130 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37829 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38131 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38131 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38131 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38144 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38145 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38147 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38146 - "GET /api/utc/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60033 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59558 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59562 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59563 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59561 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59563 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59563 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59563 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59572 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59573 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43318 - "GET /api/utc/domains HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43319 - "GET /api/utc/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43320 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26468 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26469 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26470 - "GET /api/utc/domains HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26472 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26471 - "GET /api/utc/faqs?page_size=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39402 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39403 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39407 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39406 - "GET /api/vectors/collections HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39408 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57740 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57741 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57744 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57745 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57743 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57745 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57745 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57745 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28727 - "POST /api/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28730 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28732 - "GET /api/vectors/collections HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28733 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28734 - "GET /api/configs/chat HTTP/1.1" 200 OK

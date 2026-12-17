@@ -1,0 +1,106 @@
+
+> chat-assistant@10.0.0 dev
+> next dev --hostname localhost --port 3000
+
+   ▲ Next.js 15.2.8
+   - Local:        http://localhost:3000
+   - Network:      http://localhost:3000
+   - Environments: .env
+   - Experiments (use with caution):
+     · proxyTimeout: 300000
+
+ ✓ Starting...
+ ✓ Ready in 10.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 10.1s (3904 modules)
+ GET / 200 in 47ms
+ ○ Compiling /auth/login ...
+ ✓ Compiled /auth/login in 2s (3941 modules)
+ GET /auth/login 200 in 2357ms
+ GET / 200 in 617ms
+ GET /auth/login 200 in 44ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1205ms (3945 modules)
+ GET /sw.js 404 in 1441ms
+ GET / 200 in 1104ms
+ GET / 200 in 68ms
+ ○ Compiling /api/conversations ...
+ ✓ Compiled /api/conversations in 1004ms (3949 modules)
+ GET /api/conversations 200 in 1279ms
+ GET /api/conversations 200 in 49ms
+ GET /api/conversations 200 in 30ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 3.8s (4201 modules)
+ GET /admin 200 in 7078ms
+ ○ Compiling /admin/knowledge ...
+ ✓ Compiled /admin/knowledge in 2.1s (4226 modules)
+ GET /admin/knowledge 200 in 6897ms
+ ✓ Compiled /auth/login in 373ms (2187 modules)
+ GET /auth/login 200 in 5304ms
+ GET / 200 in 36ms
+ ✓ Compiled /api/conversations in 460ms (2193 modules)
+ GET /api/conversations 200 in 661ms
+ GET /api/conversations 200 in 113ms
+ GET /api/conversations 200 in 28ms
+ GET /api/conversations 200 in 23ms
+ ○ Compiling /chats ...
+ ✓ Compiled /chats in 1556ms (4253 modules)
+ GET /chats 200 in 1786ms
+ GET / 200 in 23ms
+ GET /api/conversations 200 in 62ms
+ GET /api/conversations 200 in 50ms
+ GET /auth/login 200 in 115ms
+ GET / 200 in 15ms
+ GET /api/conversations 200 in 33ms
+ GET /api/conversations 200 in 33ms
+ GET /api/conversations 200 in 27ms
+ GET /api/conversations 200 in 31ms
+ POST /api/conversations 200 in 5379ms
+ GET /api/conversations 200 in 29ms
+ GET /auth/login 200 in 33ms
+ GET / 200 in 17ms
+ GET /api/conversations 200 in 39ms
+ GET /api/conversations 200 in 35ms
+ GET /api/conversations 200 in 46ms
+ GET /api/conversations 200 in 38ms
+ POST /api/conversations 200 in 3329ms
+ GET /api/conversations 200 in 27ms
+ GET / 200 in 637ms
+ GET /api/conversations 200 in 143ms
+ GET /api/conversations 200 in 147ms
+ GET /auth/login 200 in 52ms
+ GET / 200 in 27ms
+ GET /api/conversations 200 in 48ms
+ GET /api/conversations 200 in 43ms
+ GET /api/conversations 200 in 33ms
+ GET /api/conversations 200 in 31ms
+ GET /auth/login 200 in 35ms
+ GET / 200 in 11ms
+ GET /api/conversations 200 in 82ms
+ GET /api/conversations 200 in 37ms
+ GET /api/conversations 200 in 31ms
+ GET /api/conversations 200 in 24ms
+ ○ Compiling /admin/stats ...
+ ✓ Compiled /admin/stats in 1442ms (4252 modules)
+ GET /admin/stats 200 in 1811ms
+ GET / 200 in 474ms
+ GET /auth/login 200 in 79ms
+ GET / 200 in 15ms
+ GET /api/conversations 200 in 39ms
+ GET /api/conversations 200 in 39ms
+ GET /api/conversations 200 in 43ms
+ GET /api/conversations 200 in 24ms
+ GET /admin/knowledge 200 in 53ms
+ ○ Compiling /admin/faqs ...
+ ✓ Compiled /admin/faqs in 3.6s (4261 modules)
+ GET /admin/faqs 200 in 7715ms
+ ○ Compiling /admin/chat-config ...
+ ✓ Compiled /admin/chat-config in 1526ms (4278 modules)
+ GET /admin/chat-config 200 in 1753ms
+ GET /auth/login 200 in 53ms
+ GET / 200 in 27ms
+ GET /api/conversations 200 in 32ms
+ GET /api/conversations 200 in 32ms
+ GET /api/conversations 200 in 29ms
+ GET /api/conversations 200 in 25ms
+ GET /admin/chat-config 200 in 38ms
