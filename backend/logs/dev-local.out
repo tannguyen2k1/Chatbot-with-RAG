@@ -233,3 +233,15 @@ INFO:     127.0.0.1:28730 - "GET /api/configs/general HTTP/1.1" 200 OK
 INFO:     127.0.0.1:28732 - "GET /api/vectors/collections HTTP/1.1" 200 OK
 INFO:     127.0.0.1:28733 - "GET /api/configs/chat HTTP/1.1" 200 OK
 INFO:     127.0.0.1:28734 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22727 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26650 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26654 - "GET /api/configs/general HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26658 - "GET /api/utc/sample-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26661 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26657 - "GET /api/configs/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26661 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26661 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26661 - "GET /api/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26663 - "GET /api/conversations/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26146 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:26147 - "GET /api/health HTTP/1.1" 404 Not Found

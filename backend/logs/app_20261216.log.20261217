@@ -1,0 +1,10 @@
+2026-12-17 13:11:23,344 [INFO] app: GET / 200 6.18ms UA=curl/8.23.0 IP=127.0.0.1 user_id=-
+2026-12-17 13:12:30,762 [INFO] app: POST /api/auth/login 200 454.45ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=-
+2026-12-17 13:12:30,983 [INFO] app: GET /api/configs/general 200 161.63ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-17 13:12:31,708 [INFO] app: GET /api/utc/sample-questions 200 102.72ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-17 13:12:31,737 [INFO] app: GET /api/conversations 200 71.72ms UA=node IP=127.0.0.1 user_id=1
+2026-12-17 13:12:31,741 [INFO] app: GET /api/configs/chat 200 139.16ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1
+2026-12-17 13:12:31,795 [INFO] app: GET /api/conversations 200 25.80ms UA=node IP=127.0.0.1 user_id=1
+2026-12-17 13:12:33,872 [INFO] app: GET /api/conversations 200 16.81ms UA=node IP=127.0.0.1 user_id=1
+2026-12-17 13:12:33,918 [INFO] app: GET /api/conversations 200 16.85ms UA=node IP=127.0.0.1 user_id=1
+2026-12-17 13:12:34,034 [INFO] app: GET /api/conversations/2 200 16.01ms UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36 IP=127.0.0.1 user_id=1

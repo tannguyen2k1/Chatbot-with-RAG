@@ -104,3 +104,10 @@
  GET /api/conversations 200 in 29ms
  GET /api/conversations 200 in 25ms
  GET /admin/chat-config 200 in 38ms
+ GET / 200 in 1330ms
+ GET /auth/login 200 in 58ms
+ GET / 200 in 20ms
+ GET /api/conversations 200 in 147ms
+ GET /api/conversations 200 in 52ms
+ GET /api/conversations 200 in 32ms
+ GET /api/conversations 200 in 44ms
